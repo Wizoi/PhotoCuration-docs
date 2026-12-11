@@ -7,7 +7,7 @@ title: Install and get started
 ## Requirements
 
 - Adobe Lightroom Classic, current release (13.0 or later).
-- Windows 10 or 11, 64-bit.
+- Windows 10 or 11 (64-bit), or a Mac with Apple silicon (M1 or later).
 - Graphics: an NVIDIA card is fastest. Other DirectX 12 graphics cards (AMD, Intel) are
   supported. Without a supported card it runs on the processor, which is much slower.
 - About 6 GB free disk space for the models, downloaded the first time it runs.
