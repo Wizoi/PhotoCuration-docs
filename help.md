@@ -30,6 +30,8 @@ title: Install and get started
 3. Pick the event type. PhotoCuration analyzes the folder, then sets flags, stars, crops and
    develop settings. **Edit > Undo** takes an apply back.
 
+See [how it curates each event type](how-it-curates.md) for the rules in plain words.
+
 ## Teach it your taste
 
 Change any flag or star you disagree with and edit a few photos, then run

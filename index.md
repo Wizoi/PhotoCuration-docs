@@ -7,6 +7,7 @@ develops your photos the way you would, and learns from the changes you make aft
 Everything runs on your own computer.
 
 - [Install and get started](help.md)
+- [How it curates each event type](how-it-curates.md)
 - [Privacy policy](privacy.md)
 - [Terms of use](terms.md)
 - [Third-party notices](notices.md)
