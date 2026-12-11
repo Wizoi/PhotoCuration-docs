@@ -48,4 +48,4 @@ If you email us, we use your message only to answer it.
 
 ## Contact
 
-SUPPORT_EMAIL
+[kidzi+photocuration@idzifamily.com](mailto:kidzi+photocuration@idzifamily.com)

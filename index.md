@@ -13,5 +13,5 @@ Everything runs on your own computer.
 
 ## Support
 
-Email SUPPORT_EMAIL. Please include your Lightroom Classic version, Windows version, graphics
+Email [kidzi+photocuration@idzifamily.com](mailto:kidzi+photocuration@idzifamily.com). Please include your Lightroom Classic version, Windows version, graphics
 card, and the text of **Library > Plug-in Extras > Setup check...**.

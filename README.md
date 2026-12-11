@@ -6,4 +6,4 @@ Public support, help, privacy and terms pages for the PhotoCuration Lightroom Cl
 Published with GitHub Pages from the `main` branch (Jekyll). The pages marked DRAFT need Kevin's
 review, and the privacy page a lawyer's review, before the Exchange submission.
 
-Placeholders to fill: `SUPPORT_EMAIL`, the public product name (working name: PhotoCuration).
+Placeholders to fill: `[kidzi+photocuration@idzifamily.com](mailto:kidzi+photocuration@idzifamily.com)`, the public product name (working name: PhotoCuration).
