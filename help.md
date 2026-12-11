@@ -35,7 +35,8 @@ title: Install and get started
 Change any flag or star you disagree with and edit a few photos, then run
 **Teach from my changes...**. It learns per event type.
 
-## Face recognition (optional, off by default)
+## Face recognition (on by default, can be turned off)
 
 Turning it on lets PhotoCuration recognise the same person across a shoot, so it can make sure
-everyone gets a good photo. See the [privacy policy](privacy.md) before turning it on.
+everyone gets a good photo. It runs only on your computer. Turn it off in **File > Plug-in Manager > PhotoCuration >
+Face recognition...**. See the [privacy policy](privacy.md).
