@@ -17,13 +17,13 @@ anyone else.
 
 ## Face recognition
 
-Face recognition is **off by default**. If you turn it on, PhotoCuration computes a numeric face
-template for people in the shoot you are curating, only to group photos of the same person. These
-templates:
+Face recognition is **off by default**. You turn it on in **File > Plug-in Manager > PhotoCuration >
+Face recognition...**. When it is on, PhotoCuration computes a numeric face template for people in
+the shoot being curated, only to group photos of the same person. These templates:
 
-- stay on your computer and are never uploaded;
-- are stored per shoot and deleted when the analysis ends, unless you choose to keep them;
-- can be deleted at any time with **Delete all face data** in the plugin settings.
+- exist only in memory while that shoot is being analyzed;
+- are never written to disk, uploaded or shared;
+- are gone when the analysis ends. Turning face recognition off stops it for every later shoot.
 
 Face templates can count as biometric data under laws such as the Illinois Biometric Information
 Privacy Act, Texas CUBI, Washington's My Health My Data Act and the EU/UK GDPR. When you turn face
