@@ -12,3 +12,5 @@ title: Terms of use
    any consent the law requires (see the [privacy policy](privacy.md)).
 5. The software is provided "as is", without warranty, to the extent the law allows.
 6. Third-party components are used under their own licenses ([notices](notices.md)).
+
+Copyright © 2026 Kevin Idzi. Support: [kidzi+photocuration@idzifamily.com](mailto:kidzi+photocuration@idzifamily.com)

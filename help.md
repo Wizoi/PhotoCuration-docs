@@ -2,7 +2,7 @@
 title: Install and get started
 ---
 
-*DRAFT — written against plugin 0.4; steps change with the installer.*
+*DRAFT — written for version 0.5.*
 
 ## Requirements
 
@@ -14,9 +14,14 @@ title: Install and get started
 
 ## Install
 
-1. Run the PhotoCuration installer. It installs the plugin and its local analysis service.
-2. Open Lightroom Classic. The plugin appears under **File > Plug-in Manager** as PhotoCuration.
-3. Run **Library > Plug-in Extras > Setup check...**. The first run downloads the models.
+1. Get PhotoCuration from the Adobe Exchange ([exchange.adobe.com](https://exchange.adobe.com), search
+   "PhotoCuration"). The Creative Cloud desktop app installs it into Lightroom Classic for you.
+2. Restart Lightroom Classic. The plugin appears under **File > Plug-in Manager** as PhotoCuration.
+3. Choose **Library > Plug-in Extras > Setup check...** and press **Set up PhotoCuration**. It
+   downloads Python, the AI libraries and the models (3-5 GB, once; 10-30 minutes) into
+   `%LOCALAPPDATA%\PhotoCuration`. You can keep working in Lightroom while it runs.
+4. The free trial lasts 14 days. To activate a purchase, open Setup check and press
+   **Enter license code...**.
 
 ## Curate a shoot
 
