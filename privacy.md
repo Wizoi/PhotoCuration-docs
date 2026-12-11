@@ -38,9 +38,9 @@ your IP address as for any download. No personal data is sent.
 
 ## Purchases
 
-If you buy PhotoCuration through Adobe Exchange, payment is handled by Adobe and its payment
-provider, FastSpring, under their privacy policies. We receive only what we need to provide your
-license.
+PhotoCuration is free. If a paid edition is offered later, payment through Adobe Exchange is
+handled by Adobe and its payment provider, FastSpring, under their privacy policies, and we would
+receive only what we need to provide your license.
 
 ## Support email
 

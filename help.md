@@ -20,8 +20,7 @@ title: Install and get started
 3. Choose **Library > Plug-in Extras > Setup check...** and press **Set up PhotoCuration**. It
    downloads Python, the AI libraries and the models (3-5 GB, once; 10-30 minutes) into
    `%LOCALAPPDATA%\PhotoCuration`. You can keep working in Lightroom while it runs.
-4. The free trial lasts 14 days. To activate a purchase, open Setup check and press
-   **Enter license code...**.
+4. PhotoCuration is free. There is no account, sign-in or license code.
 
 ## Curate a shoot
 
